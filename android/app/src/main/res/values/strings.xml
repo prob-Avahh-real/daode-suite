@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">道德经组曲</string>
+    <string name="title_activity_main">道德经组曲</string>
+    <string name="package_name">com.skat.daodesuite</string>
+    <string name="custom_url_scheme">com.skat.daodesuite</string>
+</resources>
