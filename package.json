@@ -11,8 +11,7 @@
     "sync:ios": "LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 npm run build && LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 npx cap sync ios",
     "open:android": "npx cap open android",
     "open:ios": "npx cap open ios",
-    "apk": "npm run sync:android && cd android && node ../../tools/run-gradle-android.mjs assembleDebug",
-    "test": "node --test test/*.test.js"
+    "apk": "npm run sync:android && cd android && node ../../tools/run-gradle-android.mjs assembleDebug"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
